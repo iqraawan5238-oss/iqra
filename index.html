@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luma Studio is a creative partner for thoughtful brands, beautiful spaces, and meaningful experiences.">
-  <title>Luma Studio — Thoughtful by Design</title>
+  <meta name="description" content="Aurelia Creative Studio is a creative partner for thoughtful brands, beautiful spaces, and meaningful experiences.">
+  <title>Aurelia Creative Studio — Thoughtful by Design</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -13,15 +13,22 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="Luma Studio home">
-        <span class="brand-mark" aria-hidden="true">L</span>
-        <span>Luma<span class="brand-light"> Studio</span></span>
+      <a class="brand" href="#home" aria-label="Aurelia Creative Studio home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Aurelia<span class="brand-light"> Creative Studio</span></span>
       </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
       <nav class="main-nav" aria-label="Main navigation">
-        <a href="#about">Our story</a>
-        <a href="#services">What we do</a>
-        <a href="#gallery">Selected work</a>
-        <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">Dark mode</span>
+        </button>
       </nav>
     </div>
   </header>
@@ -32,10 +39,10 @@
       <div class="hero-image" role="img" aria-label="Sunlit modern architecture surrounded by greenery"></div>
       <div class="hero-shade"></div>
       <div class="container hero-content">
-        <p class="eyebrow hero-eyebrow"><span></span> Independent creative studio · Est. 2016</p>
+        <p class="eyebrow hero-eyebrow"><span></span> Welcome to Aurelia · Independent creative studio</p>
         <h1>Thoughtful ideas.<br><em>Lasting impact.</em></h1>
         <p class="hero-copy">We shape brands and spaces with intention, bringing good ideas to life with clarity, character, and care.</p>
-        <a class="button button-light" href="#services">Discover what we do <span aria-hidden="true">↘</span></a>
+        <a class="button button-light" id="welcome-button" href="#services">Discover what we do <span aria-hidden="true">↘</span></a>
       </div>
       <a class="hero-scroll" href="#about"><span></span> Scroll to explore</a>
     </section>
@@ -68,21 +75,21 @@
           <p class="section-intro">The right mix of insight and imagination to help good things grow into great things.</p>
         </div>
         <div class="service-grid">
-          <article class="service-card">
+          <article class="service-card" tabindex="0" role="group" aria-label="Service: Find your focus. Press Enter or Space to highlight.">
             <span class="service-icon" aria-hidden="true">✳</span>
             <p class="card-number">01 / STRATEGY</p>
             <h3>Find your focus</h3>
             <p>Clear direction for brands ready to say something meaningful and stand apart.</p>
             <a href="#contact" aria-label="Ask about brand strategy">↗</a>
           </article>
-          <article class="service-card service-card-featured">
+          <article class="service-card service-card-featured" tabindex="0" role="group" aria-label="Service: Make it memorable. Press Enter or Space to highlight.">
             <span class="service-icon" aria-hidden="true">◈</span>
             <p class="card-number">02 / IDENTITY</p>
             <h3>Make it memorable</h3>
             <p>Distinctive identities that feel like you, connect with people, and last.</p>
             <a href="#contact" aria-label="Ask about visual identity">↗</a>
           </article>
-          <article class="service-card">
+          <article class="service-card" tabindex="0" role="group" aria-label="Service: Shape the feeling. Press Enter or Space to highlight.">
             <span class="service-icon" aria-hidden="true">⌂</span>
             <p class="card-number">03 / SPACES</p>
             <h3>Shape the feeling</h3>
@@ -131,7 +138,7 @@
           <p class="eyebrow"><span class="eyebrow-line"></span> Your turn</p>
           <h2>Have a good<br><em>one in mind?</em></h2>
           <p class="body-copy">Tell us a little about it. We’d love to hear what you’re working on and explore what we could make together.</p>
-          <a class="contact-email" href="mailto:hello@lumastudio.example">hello@lumastudio.example <span aria-hidden="true">↗</span></a>
+          <a class="contact-email" href="mailto:hello@aureliacreative.example">hello@aureliacreative.example <span aria-hidden="true">↗</span></a>
         </div>
         <form class="contact-form" action="#" method="post">
           <div class="form-row">
@@ -148,13 +155,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">L</span><span>Luma<span class="brand-light"> Studio</span></span></a>
-      <p>© 2025 Luma Studio. Made with intention.</p>
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">A</span><span>Aurelia<span class="brand-light"> Creative Studio</span></span></a>
+      <p>© 2025 Aurelia Creative Studio. Made with intention.</p>
       <div class="social-links" aria-label="Social media">
         <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
         <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <script src="script.js" defer></script>
 </body>
 </html>
